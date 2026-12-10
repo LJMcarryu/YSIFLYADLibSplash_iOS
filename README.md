@@ -1,9 +1,9 @@
 # 萤石仅开屏 iOS SDK
 
 <!-- ifly-fast-release-notice:start -->
-当前版本：`6.5.5`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+当前版本：`6.6.0`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
 
-<!-- ifly-release-status: {"version":"6.5.5","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.5/ys-splash/fast-release-record.json"} -->
+<!-- ifly-release-status: {"version":"6.6.0","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys-splash/fast-release-record.json"} -->
 
 <!-- ifly-fast-release-notice:end -->
 
@@ -17,11 +17,11 @@
 
 | 接入方式 | 独立示例 | 首次准备 |
 | --- | --- | --- |
+| SwiftPM | [YSIFLYADLibSplashSwiftPMSimple](YSIFLYADLibSplashSwiftPMSimple/README.md) | 打开 workspace，解析远程 6.6.0 包 |
 | CocoaPods | [YSIFLYADLibSimple](YSIFLYADLibSimple/README.md) | 在示例目录运行 `pod install` |
-| SwiftPM | [YSIFLYADLibSplashSwiftPMSimple](YSIFLYADLibSplashSwiftPMSimple/README.md) | 打开 workspace，解析远程 6.5.5 包 |
 | 手动集成 | [YSIFLYADLibSplashManualSimple](YSIFLYADLibSplashManualSimple/README.md) | 运行示例内 `准备SDK.py`，再打开 workspace |
 
-三种接入示例的依赖均固定为 SDK `6.5.5`；各方式的验证范围见对应示例 README，接入后仍需在实际宿主 App 中验证广告展示与业务流程。
+三种接入示例的依赖均固定为 SDK `6.6.0`；各方式的验证范围见对应示例 README，接入后仍需在实际宿主 App 中验证广告展示与业务流程。
 
 ## 能力与接入身份
 
@@ -44,7 +44,13 @@
 
 ## 安装
 
-推荐使用 CocoaPods 官方 trunk 的精确版本：
+### Swift Package Manager（推荐）
+
+在 Xcode 添加 `https://github.com/LJMcarryu/YSIFLYADLibSplash_iOS.git`，选择 Exact Version `6.6.0`，按安装指南选择 Product 并配置宿主链接与资源。
+
+### CocoaPods
+
+CocoaPods 使用同版 TOS Podspec：
 
 ```ruby
 source 'https://cdn.cocoapods.org/'
@@ -52,7 +58,7 @@ platform :ios, '11.0'
 
 target 'YourApp' do
   use_frameworks!
-  pod 'YSIFLYADLibSplash', '6.5.5'
+  pod 'YSIFLYADLibSplash', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys-splash/YSIFLYADLibSplash.podspec'
 end
 ```
 
@@ -61,7 +67,7 @@ pod install
 open YourApp.xcworkspace
 ```
 
-该版本通过 CocoaPods trunk 安装，可直接使用官方 CocoaPods trunk。CocoaPods 自动加入资源、`-ObjC` 和所需系统库。
+该版本通过 CocoaPods 同版 TOS Podspec 安装，可直接使用CocoaPods 同版 TOS Podspec。CocoaPods 自动加入资源、`-ObjC` 和所需系统库。
 
 手动集成见[安装与资源配置](docs/接入指南/安装与资源配置.md)。三种方式选择一种；依赖名为 `YSIFLYADLibSplash`，代码始终导入 `YSIFLYADLib`。
 

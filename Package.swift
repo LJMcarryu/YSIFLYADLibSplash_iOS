@@ -7,7 +7,7 @@ import PackageDescription
 
 let package = Package(
     name: "YSIFLYADLibSplash",
-    // 6.5.5 目标二进制继续按 iOS 11 构建；资源由资源 target 同步投递。
+    // 6.6.0 目标二进制继续按 iOS 11 构建；资源由资源 target 同步投递。
     platforms: [
         .iOS("11.0"),
     ],
@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "YSIFLYADLib",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.5.5/ys-splash/YSIFLYADLib-SplashOnly.xcframework.zip",
-            checksum: "e269531cc796116f9ad6a66af6309b6323a28df670446433733ece10bcd506b2"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys-splash/YSIFLYADLib-SplashOnly.xcframework.zip",
+            checksum: "32343370b2a4d531f089fbb5e14dc564bddc59e127ddb6f44b359c2cb2ccdad8"
         ),
         .target(
             name: "YSIFLYADLibResources",
