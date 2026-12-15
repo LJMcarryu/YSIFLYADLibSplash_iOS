@@ -2,11 +2,11 @@
 
 Pod::Spec.new do |s|
   s.name     = 'YSIFLYADLibSplash'
-  s.version = '6.6.0'
+  s.version = '6.6.2-beta.1'
   s.summary  = '萤石 YS 图片和视频仅开屏广告 SDK。'
   s.homepage = 'https://github.com/LJMcarryu/YSIFLYADLibSplash_iOS'
   s.author   = { 'LJMcarryu' => 'jmliu6@iflytek.com' }
-  s.source = { :http => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys-splash/YSIFLYADLib-SplashOnly-6.6.0.zip', :sha256 => '625081a300b1df77a04be8dde4e3171288e0647b62eae03e53c83b6bea95c8c7' }
+  s.source = { :http => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/ys-splash/YSIFLYADLib-SplashOnly-6.6.2-beta.1.zip', :sha256 => '7fd24d5b0bf467befce526646baa6ef6eca14c3ba93d2617e97f1b16a96fdb33' }
   s.license  = { :type => 'MIT', :file => 'LICENSE' }
   s.platform = :ios, '11.0'
   s.static_framework = true

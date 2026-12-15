@@ -1,11 +1,10 @@
 # 萤石仅开屏 iOS SDK
 
-<!-- ifly-fast-release-notice:start -->
-当前版本：`6.6.0`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+<!-- ifly-formal-metadata:start -->
+当前版本：`6.6.2-beta.1`。发布状态与验证范围以 `release-state.json` 和本版发布记录为准。
 
-<!-- ifly-release-status: {"version":"6.6.0","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys-splash/fast-release-record.json"} -->
-
-<!-- ifly-fast-release-notice:end -->
+<!-- ifly-release-status: {"version":"6.6.2-beta.1","status":"FORMAL","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/ys-splash/release-record.json"} -->
+<!-- ifly-formal-metadata:end -->
 
 `YSIFLYADLibSplash` 为 iOS App 提供图片和视频开屏广告；本仓库包含分发清单、接入指南与示例。
 
@@ -17,11 +16,11 @@
 
 | 接入方式 | 独立示例 | 首次准备 |
 | --- | --- | --- |
-| SwiftPM | [YSIFLYADLibSplashSwiftPMSimple](YSIFLYADLibSplashSwiftPMSimple/README.md) | 打开 workspace，解析远程 6.6.0 包 |
+| SwiftPM | [YSIFLYADLibSplashSwiftPMSimple](YSIFLYADLibSplashSwiftPMSimple/README.md) | 打开 workspace，解析远程 6.6.2-beta.1 包 |
 | CocoaPods | [YSIFLYADLibSimple](YSIFLYADLibSimple/README.md) | 在示例目录运行 `pod install` |
 | 手动集成 | [YSIFLYADLibSplashManualSimple](YSIFLYADLibSplashManualSimple/README.md) | 运行示例内 `准备SDK.py`，再打开 workspace |
 
-三种接入示例的依赖均固定为 SDK `6.6.0`；各方式的验证范围见对应示例 README，接入后仍需在实际宿主 App 中验证广告展示与业务流程。
+三种接入示例的依赖均固定为 SDK `6.6.2-beta.1`；各方式的验证范围见对应示例 README，接入后仍需在实际宿主 App 中验证广告展示与业务流程。
 
 ## 能力与接入身份
 
@@ -46,7 +45,7 @@
 
 ### Swift Package Manager（推荐）
 
-在 Xcode 添加 `https://github.com/LJMcarryu/YSIFLYADLibSplash_iOS.git`，选择 Exact Version `6.6.0`，按安装指南选择 Product 并配置宿主链接与资源。
+在 Xcode 添加 `https://github.com/LJMcarryu/YSIFLYADLibSplash_iOS.git`，选择 Exact Version `6.6.2-beta.1`，按安装指南选择 Product 并配置宿主链接与资源。
 
 ### CocoaPods
 
@@ -58,7 +57,7 @@ platform :ios, '11.0'
 
 target 'YourApp' do
   use_frameworks!
-  pod 'YSIFLYADLibSplash', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys-splash/YSIFLYADLibSplash.podspec'
+  pod 'YSIFLYADLibSplash', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/ys-splash/YSIFLYADLibSplash.podspec'
 end
 ```
 
