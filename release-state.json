@@ -2,7 +2,7 @@
   "podspecDelivery": "tos",
   "schemaVersion": 4,
   "distributionBackend": "tos",
-  "phase": "FROZEN",
+  "phase": "CLOSED",
   "version": "6.6.2-beta.1",
   "channel": "ys-splash",
   "repository": "LJMcarryu/YSIFLYADLibSplash_iOS",
@@ -36,5 +36,8 @@
       "sha256": "8e33ed4e5dbf2ea70cf6378c5fbb274cf241a0dce2dfa7b6c044c6f1b831f5f3",
       "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/ys-splash/YSIFLYADLibSplash.podspec"
     }
-  ]
+  ],
+  "distributionRevisionId": "8ff370bcc7fbb00573ebf2ac295aec1cee8befb8cfed8caf038ae999c5b67dca",
+  "verifyReceiptSha256": "ccfd75cca3552a138680355426e69f9f4df7e89a9af3d20930177d41737074b7",
+  "tagCommit": "00356a11f5df0730439504c1b8c302079f4f514d"
 }
